@@ -1,7 +1,20 @@
 ---
 name: lab-report-from-template
-description: 按学校或课程提供的实验报告模板（.doc/.docx 表格式模板）批量生成多份格式不变的实验报告：只替换模板单元格文字，生成 N 份 .docx，可导出 PDF 并按“学号-姓名”打包 zip。当用户提供实验报告模板并要求“按模板写/填实验报告”“每讲一份”“排版不要动”“先看 docx 再审阅转 PDF”“实验报告打包提交”时使用。适用于任何“套模板、只换内容”的批量报告任务，不限于某门课程。
-agent_created: true
+display_name: 实验报告模板套打
+display_name_en: Lab Report from Template
+description: "按学校或课程提供的实验报告模板（.doc/.docx 表格式模板）批量生成多份格式不变的实验报告：只替换模板单元格文字，生成 N 份 .docx，可导出 PDF 并按“学号-姓名”打包 zip。当用户提供实验报告模板并要求“按模板写/填实验报告”“每讲一份”“排版不要动”“先看 docx 再审阅转 PDF”“实验报告打包提交”时使用。适用于任何“套模板、只换内容”的批量报告任务，不限于某门课程。"
+description_zh: "按表格式实验报告模板批量套打生成多份 docx/PDF，严格保留原版式，并自动完成体检、修版与打包提交。"
+description_en: "Batch-fill table-based lab report templates into multiple docx/PDF files with unchanged layout, plus automated QA, layout fixes and zip packaging."
+examples_zh:
+- "按这个实验报告模板，把第一讲到第六讲各生成一份，排版不要动"
+- "先给我 docx 审阅，确认后再转 PDF 并打包成 学号-姓名.zip"
+- "封面姓名学号班级日期是……，帮我按模板填好"
+examples_en:
+- "Fill this lab report template for lectures 1 to 6 without changing the layout"
+- "Generate docx first for review, then export PDFs and pack them into a zip"
+- "Fill in the cover fields and generate one report per lecture"
+version: 1.0.0
+author: "Lukaaaa77"
 ---
 
 # 实验报告模板套打（lab-report-from-template）
